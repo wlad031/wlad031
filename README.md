@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Vlad
 
-Welcome to my GitHub profile! I'm a **Java Developer** with over 8 years of experience, **Team Lead** and **Engineering Manager**, and an enthusiast of all things **DevOps** and **Homelab**.
+Welcome to my GitHub profile! I'm a **Java Developer** with over 9 years of experience, **Team Lead** and **Engineering Manager**, and an enthusiast of all things **DevOps** and **Homelab**.
 
 ---
 
@@ -26,6 +26,8 @@ Welcome to my GitHub profile! I'm a **Java Developer** with over 8 years of expe
 ---
 
 ## 🔧 Technologies & Tools
+
+[![AI coding: Pi](https://img.shields.io/badge/AI%20coding-Pi-A89984?style=for-the-badge&labelColor=282828)](https://github.com/badlogic/pi-mono)
 
 #### **Languages:**
 <div align="left">
@@ -90,7 +92,7 @@ Google Cloud, DigitalOcean, Self-hosted servers
 
 ## 📫 Get in Touch
 
-- **Website:** [vgerasimov.dev](https://blog.vgerasimov.dev) (🙈 don't look there yet, please, the only post there is 7 years old).
+- **Website:** [vgerasimov.dev](https://blog.vgerasimov.dev) (🙈 don't look there yet, please, the only post there is quite old).
 - **Email:** gerasimovvs@yahoo.com / me@vgerasimov.dev
 
 <div align="left">
@@ -104,7 +106,7 @@ Google Cloud, DigitalOcean, Self-hosted servers
 
 ---
 
-## 🎯 Goals for 2025
+## 🎯 Goals
 
 - **LifeDB**: I have so many ideas about it!
 - Learn more about using **AI** in software development.
