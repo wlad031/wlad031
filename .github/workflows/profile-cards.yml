@@ -1,0 +1,55 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          path: profile/stats.svg
+          token: ${{ github.token }}
+          fail_on_error: true
+          options: username=${{ github.repository_owner }}&hide_title=true&show_icons=true&include_all_commits=true&theme=gruvbox&hide_border=true
+
+      - name: Generate languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          path: profile/top-langs.svg
+          token: ${{ github.token }}
+          fail_on_error: true
+          options: username=${{ github.repository_owner }}&hide_title=true&layout=compact&langs_count=6&theme=gruvbox&hide_border=true
+
+      - name: Commit generated cards
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile/stats.svg profile/top-langs.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update profile statistics cards'
+            git push
+          fi
+
+      - name: Generate detailed metrics
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          user: ${{ github.repository_owner }}
+          filename: profile/github-metrics.svg
+          base: header, activity, community, repositories
