@@ -18,9 +18,11 @@ Welcome to my GitHub profile! I'm a **Java Developer** with over 9 years of expe
 ---
 
 <div align="center">
-  <img src="./profile/stats.svg" height="150" alt="stats graph"  />
-  <img src="./profile/top-langs.svg" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=wlad031&locale=en&mode=daily&theme=gruvbox&hide_border=true&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="./profile/stats.svg" height="135" alt="GitHub statistics" />
+  <img src="./profile/top-langs.svg" height="135" alt="Most used languages" />
+</div>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=wlad031&amp;locale=en&amp;mode=daily&amp;theme=gruvbox&amp;hide_border=true&amp;border_radius=5&amp;order=3" height="135" alt="GitHub contribution streak" />
 </div>
 
 <details>
@@ -32,58 +34,38 @@ Welcome to my GitHub profile! I'm a **Java Developer** with over 9 years of expe
 
 ## 🔧 Technologies & Tools
 
-[![AI coding: Pi](https://img.shields.io/badge/AI%20coding-Pi-A89984?style=for-the-badge&labelColor=282828)](https://github.com/badlogic/pi-mono)
+**Languages**<br>
+![Java](https://img.shields.io/badge/Java-504945?style=for-the-badge&logo=openjdk&logoColor=EBDBB2)
+![Scala](https://img.shields.io/badge/Scala-504945?style=for-the-badge&logo=scala&logoColor=EBDBB2)
+![Python](https://img.shields.io/badge/Python-504945?style=for-the-badge&logo=python&logoColor=EBDBB2)
+![Go](https://img.shields.io/badge/Go-504945?style=for-the-badge&logo=go&logoColor=EBDBB2)
 
-#### **Languages:**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scala/scala-original.svg" height="40" alt="scala logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go logo"  />
-</div>
+**Infrastructure**<br>
+![Docker](https://img.shields.io/badge/Docker-504945?style=for-the-badge&logo=docker&logoColor=EBDBB2)
+![Ansible](https://img.shields.io/badge/Ansible-504945?style=for-the-badge&logo=ansible&logoColor=EBDBB2)
 
-#### **DevOps & Infrastructure:**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="40" alt="ansible logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
-</div>
+**Databases**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-504945?style=for-the-badge&logo=postgresql&logoColor=EBDBB2)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-504945?style=for-the-badge&logo=influxdb&logoColor=EBDBB2)
+![SQLite](https://img.shields.io/badge/SQLite-504945?style=for-the-badge&logo=sqlite&logoColor=EBDBB2)
+![MySQL](https://img.shields.io/badge/MySQL-504945?style=for-the-badge&logo=mysql&logoColor=EBDBB2)
+![MongoDB](https://img.shields.io/badge/MongoDB-504945?style=for-the-badge&logo=mongodb&logoColor=EBDBB2)
 
-#### **Databases:**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/influxdb/influxdb-original.svg" height="40" alt="influxdb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-</div>
+**Frameworks & technologies**<br>
+![Spring](https://img.shields.io/badge/Spring-504945?style=for-the-badge&logo=spring&logoColor=EBDBB2)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-504945?style=for-the-badge&logo=apachekafka&logoColor=EBDBB2)
+![Flutter](https://img.shields.io/badge/Flutter-504945?style=for-the-badge&logo=flutter&logoColor=EBDBB2)
+![Flask](https://img.shields.io/badge/Flask-504945?style=for-the-badge&logo=flask&logoColor=EBDBB2)
+![Gradle](https://img.shields.io/badge/Gradle-504945?style=for-the-badge&logo=gradle&logoColor=EBDBB2)
 
-#### **Frameworks** and other technologies
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="40" alt="apachekafka logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" height="40" alt="gradle logo"  />
-</div>
+**Daily tools**<br>
+![Neovim](https://img.shields.io/badge/Neovim-504945?style=for-the-badge&logo=neovim&logoColor=EBDBB2)
+![Git](https://img.shields.io/badge/Git-504945?style=for-the-badge&logo=git&logoColor=EBDBB2)
+![Bash](https://img.shields.io/badge/Bash-504945?style=for-the-badge&logo=gnubash&logoColor=EBDBB2)
+[![Pi coding agent](https://img.shields.io/badge/Pi%20coding%20agent-504945?style=for-the-badge)](https://github.com/badlogic/pi-mono)
 
-#### **Cloud & Hosting**
-Google Cloud, DigitalOcean, Self-hosted servers
+**Cloud & hosting**<br>
+Google Cloud · DigitalOcean · Self-hosted servers
 
 ---
 

@@ -52,4 +52,4 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN || github.token }}
           user: ${{ github.repository_owner }}
           filename: profile/github-metrics.svg
-          base: header, activity, community, repositories
+          base: header, activity
