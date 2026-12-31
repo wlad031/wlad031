@@ -2,51 +2,36 @@
 
 # 👋 Hi, I'm Vlad
 
-<div align="center">
-  <a href="https://cv.vgerasimov.dev"><img src="./profile/about/card-00.svg" width="380" alt="About me: I&#x27;m a Java developer, team lead, and engineering manager with over 9 years of experience. I enjoy building software as much as the systems it runs on—and I tend to bring that curiosity home to my homelab.; opens link" /></a>
-  <a href="https://commercetools.com"><img src="./profile/about/card-01.svg" width="380" alt="Build: Java is home base; Python and functional programming are part of the picture too. I have production experience with composable commerce, and also work with Docker, Ansible, Compose, and PostgreSQL.; opens link" /></a>
-  <img src="./profile/about/card-02.svg" width="380" alt="Run: I like automating infrastructure, running self-hosted services, and finding out just how much I can do with a homelab." />
-  <img src="./profile/about/card-03.svg" width="380" alt="Tinker: Neovim is my editor of choice after years with IntelliJ IDEA. Away from the editor: 3D printing and building mechanical keyboards." />
-  <a href="https://scq.io/po0kf6T"><img src="./profile/about/card-04.svg" width="380" alt="Certificates: Open Certificates; opens link" /></a>
+<div align="left">
+<a href="https://cv.vgerasimov.dev"><img src="./profile/about/card-00.svg" width="380" alt="About me: I&#x27;m a Java developer, team lead, and engineering manager with over 9 years of experience. I enjoy building software as much as the systems it runs on—and I tend to bring that curiosity home to my homelab.; opens link" /></a>&#8203;<a href="https://commercetools.com"><img src="./profile/about/card-01.svg" width="380" alt="Build: Java is home base; Python and functional programming are part of the picture too. I have production experience with composable commerce, and also work with Docker, Ansible, Compose, and PostgreSQL.; opens link" /></a>&#8203;<img src="./profile/about/card-02.svg" width="380" alt="Run: I like automating infrastructure, running self-hosted services, and finding out just how much I can do with a homelab." />&#8203;<img src="./profile/about/card-03.svg" width="380" alt="Tinker: Neovim is my editor of choice after years with IntelliJ IDEA. Away from the editor: 3D printing and building mechanical keyboards." />&#8203;<a href="https://scq.io/po0kf6T"><img src="./profile/about/card-04.svg" width="380" alt="Certificates: Open Certificates; opens link" /></a>
 </div>
 
 ## Activity
 
-<img src="./profile/combined-metrics.svg" width="820" alt="Combined GitHub and Gitea statistics, activity calendar and primary languages" />
+<div align="left">
+  <img src="./profile/combined-metrics.svg" width="760" alt="Combined GitHub and Gitea statistics, activity calendar and primary languages" />
+</div>
 
 ## 🔧 Technologies & Tools
 
-<div align="center">
-  <img src="./profile/tools/card-00.svg" width="380" alt="Languages: Java · Scala · Python · Go" />
-  <img src="./profile/tools/card-01.svg" width="380" alt="Infrastructure: Docker · Ansible" />
-  <img src="./profile/tools/card-02.svg" width="380" alt="Databases: PostgreSQL · InfluxDB · SQLite · MySQL · MongoDB" />
-  <img src="./profile/tools/card-03.svg" width="380" alt="Frameworks &amp; technologies: Spring · Apache Kafka · Flutter · Flask · Gradle" />
-  <img src="./profile/tools/card-04.svg" width="380" alt="Daily tools: Neovim · Git · Bash" />
-  <a href="https://github.com/badlogic/pi-mono"><img src="./profile/tools/card-05.svg" width="380" alt="Pi coding agent: Open Pi coding agent; opens link" /></a>
-  <img src="./profile/tools/card-06.svg" width="380" alt="Cloud &amp; hosting: Google Cloud · DigitalOcean · Self-hosted servers" />
+<div align="left">
+<img src="./profile/tools/card-00.svg" width="380" alt="Languages: Java · Scala · Python · Go" />&#8203;<img src="./profile/tools/card-01.svg" width="380" alt="Infrastructure: Docker · Ansible" />&#8203;<img src="./profile/tools/card-02.svg" width="380" alt="Databases: PostgreSQL · InfluxDB · SQLite · MySQL · MongoDB" />&#8203;<img src="./profile/tools/card-03.svg" width="380" alt="Frameworks &amp; technologies: Spring · Apache Kafka · Flutter · Flask · Gradle" />&#8203;<img src="./profile/tools/card-04.svg" width="380" alt="Daily tools: Neovim · Git · Bash" />&#8203;<a href="https://github.com/badlogic/pi-mono"><img src="./profile/tools/card-05.svg" width="380" alt="Pi coding agent: Open Pi coding agent; opens link" /></a>&#8203;<img src="./profile/tools/card-06.svg" width="380" alt="Cloud &amp; hosting: Google Cloud · DigitalOcean · Self-hosted servers" />
 </div>
 
 ## 📊 Current Projects
 
-<div align="center">
-  <a href="https://github.com/wlad031/shoutrrr-web"><img src="./profile/projects/project-00.svg" width="380" alt="shoutrrr-web: A web interface for Shoutrrr; opens project" /></a>
-  <img src="./profile/projects/project-01.svg" width="380" alt="LifeDB: a project for securely tracking anything. There are a lot more ideas where that came from." />
-  <a href="https://github.com/wlad031/lizp"><img src="./profile/projects/project-02.svg" width="380" alt="Lizp: my own Lisp dialect, written in Scala.; opens project" /></a>
-  <a href="https://github.com/wlad031/templo"><img src="./profile/projects/project-03.svg" width="380" alt="templo: Simple template engine written in Scala; opens project" /></a>
-  <a href="https://github.com/wlad031/md4s"><img src="./profile/projects/project-04.svg" width="380" alt="md4s: Markdown for Scala; opens project" /></a>
+<div align="left">
+<a href="https://github.com/wlad031/shoutrrr-web"><img src="./profile/projects/project-00.svg" width="380" alt="shoutrrr-web: A web interface for Shoutrrr; opens project" /></a>&#8203;<img src="./profile/projects/project-01.svg" width="380" alt="LifeDB: a project for securely tracking anything. There are a lot more ideas where that came from." />&#8203;<a href="https://github.com/wlad031/lizp"><img src="./profile/projects/project-02.svg" width="380" alt="Lizp: my own Lisp dialect, written in Scala.; opens project" /></a>&#8203;<a href="https://github.com/wlad031/templo"><img src="./profile/projects/project-03.svg" width="380" alt="templo: Simple template engine written in Scala; opens project" /></a>&#8203;<a href="https://github.com/wlad031/md4s"><img src="./profile/projects/project-04.svg" width="380" alt="md4s: Markdown for Scala; opens project" /></a>
 </div>
 
 ## 🎯 Goals
 
-<img src="./profile/goals-card.svg" width="820" alt="Bring more of LifeDB to life.; Keep exploring AI in software development.; Contribute to open-source homelab automation and self-hosted tools." />
+<div align="left">
+  <img src="./profile/goals-card.svg" width="760" alt="Bring more of LifeDB to life.; Keep exploring AI in software development.; Contribute to open-source homelab automation and self-hosted tools." />
+</div>
 
 ## 📫 Get in Touch
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/wlad031/"><img src="./profile/contact/card-00.svg" width="380" alt="LinkedIn: www.linkedin.com/in/wlad031/; opens link" /></a>
-  <a href="https://www.instagram.com/wlad031/"><img src="./profile/contact/card-01.svg" width="380" alt="Instagram: www.instagram.com/wlad031/; opens link" /></a>
-  <a href="mailto:me@vgerasimov.dev"><img src="./profile/contact/card-02.svg" width="380" alt="me@vgerasimov.dev: Send an email to me@vgerasimov.dev; opens link" /></a>
-  <a href="mailto:gerasimovvs@yahoo.com"><img src="./profile/contact/card-03.svg" width="380" alt="gerasimovvs@yahoo.com: Send an email to gerasimovvs@yahoo.com; opens link" /></a>
-  <a href="https://blog.vgerasimov.dev"><img src="./profile/contact/card-04.svg" width="380" alt="Blog: My blog is still there too—though the last post is rather old.; opens link" /></a>
-  <img src="./profile/contact/card-05.svg" width="380" alt="Disclaimer: The projects and opinions shared here are my own and do not reflect the views of my employer." />
+<div align="left">
+<a href="https://www.linkedin.com/in/wlad031/"><img src="./profile/contact/card-00.svg" width="380" alt="LinkedIn: www.linkedin.com/in/wlad031/; opens link" /></a>&#8203;<a href="https://www.instagram.com/wlad031/"><img src="./profile/contact/card-01.svg" width="380" alt="Instagram: www.instagram.com/wlad031/; opens link" /></a>&#8203;<a href="mailto:me@vgerasimov.dev"><img src="./profile/contact/card-02.svg" width="380" alt="me@vgerasimov.dev: Send an email to me@vgerasimov.dev; opens link" /></a>&#8203;<a href="mailto:gerasimovvs@yahoo.com"><img src="./profile/contact/card-03.svg" width="380" alt="gerasimovvs@yahoo.com: Send an email to gerasimovvs@yahoo.com; opens link" /></a>&#8203;<a href="https://blog.vgerasimov.dev"><img src="./profile/contact/card-04.svg" width="380" alt="Blog: My blog is still there too—though the last post is rather old.; opens link" /></a>&#8203;<img src="./profile/contact/card-05.svg" width="380" alt="Disclaimer: The projects and opinions shared here are my own and do not reflect the views of my employer." />
 </div>
