@@ -18,9 +18,13 @@
 
 ## 📊 Current Projects
 
-<img src="./profile/projects-card.svg" width="820" alt="shoutrrr-web: A web interface for Shoutrrr; LifeDB: a project for securely tracking anything. There are a lot more ideas where that came from.; Lizp: my own Lisp dialect, written in Scala.; templo: Simple template engine written in Scala; md4s: Markdown for Scala" />
-
-[![Open shoutrrr\-web](./profile/links/projects-00.svg)](https://github.com/wlad031/shoutrrr-web) [![Open Lizp](./profile/links/projects-01.svg)](https://github.com/wlad031/lizp) [![Open templo](./profile/links/projects-02.svg)](https://github.com/wlad031/templo) [![Open md4s](./profile/links/projects-03.svg)](https://github.com/wlad031/md4s)
+<div align="center">
+  <a href="https://github.com/wlad031/shoutrrr-web"><img src="./profile/projects/project-00.svg" width="380" alt="shoutrrr-web: A web interface for Shoutrrr; opens project" /></a>
+  <img src="./profile/projects/project-01.svg" width="380" alt="LifeDB: a project for securely tracking anything. There are a lot more ideas where that came from." />
+  <a href="https://github.com/wlad031/lizp"><img src="./profile/projects/project-02.svg" width="380" alt="Lizp: my own Lisp dialect, written in Scala.; opens project" /></a>
+  <a href="https://github.com/wlad031/templo"><img src="./profile/projects/project-03.svg" width="380" alt="templo: Simple template engine written in Scala; opens project" /></a>
+  <a href="https://github.com/wlad031/md4s"><img src="./profile/projects/project-04.svg" width="380" alt="md4s: Markdown for Scala; opens project" /></a>
+</div>
 
 ## 🎯 Goals
 
