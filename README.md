@@ -1,19 +1,18 @@
 # 👋 Hi, I'm Vlad
 
-Welcome to my GitHub profile! I'm a **Java Developer** with over 9 years of experience, **Team Lead** and **Engineering Manager**, and an enthusiast of all things **DevOps** and **Homelab**.
+<img src="assets/profile/workbench.svg" width="820" alt="Vlad's workbench: software, systems, and side quests" />
 
----
+I'm a **Java developer**, **team lead**, and **engineering manager** with over 9 years of experience. I enjoy building software as much as the systems it runs on—and I tend to bring that curiosity home to my homelab.
+
+[CV](https://cv.vgerasimov.dev) · [Certificates](https://scq.io/po0kf6T) · [Blog](https://blog.vgerasimov.dev) · [LinkedIn](https://www.linkedin.com/in/wlad031/)
 
 ## 🚀 About Me
 
-- 📝 **[My CV](https://cv.vgerasimov.dev)**
-- 💻 I specialize in **Java** but also work with **Python**, **Docker**, **Ansible**, **Compose**, and **PostgreSQL**.
-- 🧑‍🎓 **[My Certificates](https://scq.io/po0kf6T)**
-- 🤍 I love **functional programming**!
-- 💸 Have production experience with **Composable Commerce** ([Commerce Tools](https://commercetools.com)).
-- 🤩 **Neovim** enjoyer (worked with **Intellij IDEA** many years tho).
-- 🛠️ I enjoy building and automating infrastructures, managing complex **Homelab setups**, and deploying self-hosted services.
-- 🧰 Tinkering with **3D printing** and **Mechanical keyboards building**.
+**Build.** Java is home base; Python and functional programming are part of the picture too. I have production experience with [composable commerce](https://commercetools.com), and also work with Docker, Ansible, Compose, and PostgreSQL.
+
+**Run.** I like automating infrastructure, running self-hosted services, and finding out just how much I can do with a homelab.
+
+**Tinker.** Neovim is my editor of choice after years with IntelliJ IDEA. Away from the editor: 3D printing and building mechanical keyboards.
 
 ---
 
@@ -24,6 +23,8 @@ Welcome to my GitHub profile! I'm a **Java Developer** with over 9 years of expe
 ---
 
 ## 🔧 Technologies & Tools
+
+A few things you'll find on my workbench:
 
 **Languages**<br>
 ![Java](assets/badges/java.svg)
@@ -62,34 +63,29 @@ Google Cloud · DigitalOcean · Self-hosted servers
 
 ## 📊 Current Projects
 
-- **[shoutrrr-web](https://github.com/wlad031/shoutrrr-web):** A web interface for Shoutrrr
-- **LifeDB**: Securely track anything
-- **[Lizp](https://github.com/wlad031/lizp):** My own programming languange (**Lisp** dialect) written in **Scala**)
+**[shoutrrr-web](https://github.com/wlad031/shoutrrr-web)** — a web interface for Shoutrrr.
 
----
+**LifeDB** — a project for securely tracking anything. There are a lot more ideas where that came from.
 
-## 📫 Get in Touch
-
-- **Website:** [vgerasimov.dev](https://blog.vgerasimov.dev) (🙈 don't look there yet, please, the only post there is quite old).
-- **Email:** gerasimovvs@yahoo.com / me@vgerasimov.dev
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/wlad031/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/wlad031/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-</div>
+**[Lizp](https://github.com/wlad031/lizp)** — my own Lisp dialect, written in Scala.
 
 ---
 
 ## 🎯 Goals
 
-- **LifeDB**: I have so many ideas about it!
-- Learn more about using **AI** in software development.
-- Contribute to open-source projects related to **Homelab automation** and **self-hosted solutions**
+- Bring more of **LifeDB** to life.
+- Keep exploring **AI in software development**.
+- Contribute to open-source **homelab automation and self-hosted tools**.
 
+---
+
+## 📫 Get in Touch
+
+Find me on [LinkedIn](https://www.linkedin.com/in/wlad031/) or [Instagram](https://www.instagram.com/wlad031/), or drop me an email:
+
+[me@vgerasimov.dev](mailto:me@vgerasimov.dev) · [gerasimovvs@yahoo.com](mailto:gerasimovvs@yahoo.com)
+
+My [blog](https://blog.vgerasimov.dev) is still there too—though the last post is rather old.
 
 ---
 
