@@ -4,7 +4,7 @@
 
 <img src="./profile/about-card.svg" width="820" alt="I&#x27;m a Java developer, team lead, and engineering manager with over 9 years of experience. I enjoy building software as much as the systems it runs on—and I tend to bring that curiosity home to my homelab. Build: Java is home base; Python and functional programming are part of the picture too. I have production experience with composable commerce, and also work with Docker, Ansible, Compose, and PostgreSQL. Run: I like automating infrastructure, running self-hosted services, and finding out just how much I can do with a homelab. Tinker: Neovim is my editor of choice after years with IntelliJ IDEA. Away from the editor: 3D printing and building mechanical keyboards." />
 
-[CV](https://cv.vgerasimov.dev) · [Certificates](https://scq.io/po0kf6T) · [Blog](https://blog.vgerasimov.dev) · [LinkedIn](https://www.linkedin.com/in/wlad031/) · [composable commerce](https://commercetools.com)
+[![Open CV](./profile/links/about-00.svg)](https://cv.vgerasimov.dev) [![Open Certificates](./profile/links/about-01.svg)](https://scq.io/po0kf6T) [![Open Blog](./profile/links/about-02.svg)](https://blog.vgerasimov.dev) [![Open LinkedIn](./profile/links/about-03.svg)](https://www.linkedin.com/in/wlad031/) [![Open composable commerce](./profile/links/about-04.svg)](https://commercetools.com)
 
 ## Activity
 
@@ -14,13 +14,13 @@
 
 <img src="./profile/tools-card.svg" width="820" alt="Languages: Java, Scala, Python, Go; Infrastructure: Docker, Ansible; Databases: PostgreSQL, InfluxDB, SQLite, MySQL, MongoDB; Frameworks &amp; technologies: Spring, Apache Kafka, Flutter, Flask, Gradle; Daily tools: Neovim, Git, Bash, Pi coding agent; Cloud &amp; hosting: Google Cloud, DigitalOcean, Self-hosted servers" />
 
-[Pi coding agent](https://github.com/badlogic/pi-mono)
+[![Open Pi coding agent](./profile/links/tools-00.svg)](https://github.com/badlogic/pi-mono)
 
 ## 📊 Current Projects
 
 <img src="./profile/projects-card.svg" width="820" alt="shoutrrr-web: A web interface for Shoutrrr; LifeDB: a project for securely tracking anything. There are a lot more ideas where that came from.; Lizp: my own Lisp dialect, written in Scala.; templo: Simple template engine written in Scala; md4s: Markdown for Scala" />
 
-[shoutrrr\-web](https://github.com/wlad031/shoutrrr-web) · [Lizp](https://github.com/wlad031/lizp) · [templo](https://github.com/wlad031/templo) · [md4s](https://github.com/wlad031/md4s)
+[![Open shoutrrr\-web](./profile/links/projects-00.svg)](https://github.com/wlad031/shoutrrr-web) [![Open Lizp](./profile/links/projects-01.svg)](https://github.com/wlad031/lizp) [![Open templo](./profile/links/projects-02.svg)](https://github.com/wlad031/templo) [![Open md4s](./profile/links/projects-03.svg)](https://github.com/wlad031/md4s)
 
 ## 🎯 Goals
 
@@ -30,4 +30,4 @@
 
 <img src="./profile/contact-card.svg" width="820" alt="Find me on LinkedIn or Instagram, or drop me an email: me@vgerasimov.dev · gerasimovvs@yahoo.com My blog is still there too—though the last post is rather old. The projects and opinions shared here are my own and do not reflect the views of my employer." />
 
-[LinkedIn](https://www.linkedin.com/in/wlad031/) · [Instagram](https://www.instagram.com/wlad031/) · [me@vgerasimov\.dev](mailto:me@vgerasimov.dev) · [gerasimovvs@yahoo\.com](mailto:gerasimovvs@yahoo.com) · [blog](https://blog.vgerasimov.dev)
+[![Open LinkedIn](./profile/links/contact-00.svg)](https://www.linkedin.com/in/wlad031/) [![Open Instagram](./profile/links/contact-01.svg)](https://www.instagram.com/wlad031/) [![Open me@vgerasimov\.dev](./profile/links/contact-02.svg)](mailto:me@vgerasimov.dev) [![Open gerasimovvs@yahoo\.com](./profile/links/contact-03.svg)](mailto:gerasimovvs@yahoo.com) [![Open blog](./profile/links/contact-04.svg)](https://blog.vgerasimov.dev)
