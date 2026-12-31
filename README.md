@@ -2,9 +2,13 @@
 
 # 👋 Hi, I'm Vlad
 
-<img src="./profile/about-card.svg" width="820" alt="I&#x27;m a Java developer, team lead, and engineering manager with over 9 years of experience. I enjoy building software as much as the systems it runs on—and I tend to bring that curiosity home to my homelab. Build: Java is home base; Python and functional programming are part of the picture too. I have production experience with composable commerce, and also work with Docker, Ansible, Compose, and PostgreSQL. Run: I like automating infrastructure, running self-hosted services, and finding out just how much I can do with a homelab. Tinker: Neovim is my editor of choice after years with IntelliJ IDEA. Away from the editor: 3D printing and building mechanical keyboards." />
-
-[![Open CV](./profile/links/about-00.svg)](https://cv.vgerasimov.dev) [![Open Certificates](./profile/links/about-01.svg)](https://scq.io/po0kf6T) [![Open Blog](./profile/links/about-02.svg)](https://blog.vgerasimov.dev) [![Open LinkedIn](./profile/links/about-03.svg)](https://www.linkedin.com/in/wlad031/) [![Open composable commerce](./profile/links/about-04.svg)](https://commercetools.com)
+<div align="center">
+  <a href="https://cv.vgerasimov.dev"><img src="./profile/about/card-00.svg" width="380" alt="About me: I&#x27;m a Java developer, team lead, and engineering manager with over 9 years of experience. I enjoy building software as much as the systems it runs on—and I tend to bring that curiosity home to my homelab.; opens link" /></a>
+  <a href="https://commercetools.com"><img src="./profile/about/card-01.svg" width="380" alt="Build: Java is home base; Python and functional programming are part of the picture too. I have production experience with composable commerce, and also work with Docker, Ansible, Compose, and PostgreSQL.; opens link" /></a>
+  <img src="./profile/about/card-02.svg" width="380" alt="Run: I like automating infrastructure, running self-hosted services, and finding out just how much I can do with a homelab." />
+  <img src="./profile/about/card-03.svg" width="380" alt="Tinker: Neovim is my editor of choice after years with IntelliJ IDEA. Away from the editor: 3D printing and building mechanical keyboards." />
+  <a href="https://scq.io/po0kf6T"><img src="./profile/about/card-04.svg" width="380" alt="Certificates: Open Certificates; opens link" /></a>
+</div>
 
 ## Activity
 
@@ -12,9 +16,15 @@
 
 ## 🔧 Technologies & Tools
 
-<img src="./profile/tools-card.svg" width="820" alt="Languages: Java, Scala, Python, Go; Infrastructure: Docker, Ansible; Databases: PostgreSQL, InfluxDB, SQLite, MySQL, MongoDB; Frameworks &amp; technologies: Spring, Apache Kafka, Flutter, Flask, Gradle; Daily tools: Neovim, Git, Bash, Pi coding agent; Cloud &amp; hosting: Google Cloud, DigitalOcean, Self-hosted servers" />
-
-[![Open Pi coding agent](./profile/links/tools-00.svg)](https://github.com/badlogic/pi-mono)
+<div align="center">
+  <img src="./profile/tools/card-00.svg" width="380" alt="Languages: Java · Scala · Python · Go" />
+  <img src="./profile/tools/card-01.svg" width="380" alt="Infrastructure: Docker · Ansible" />
+  <img src="./profile/tools/card-02.svg" width="380" alt="Databases: PostgreSQL · InfluxDB · SQLite · MySQL · MongoDB" />
+  <img src="./profile/tools/card-03.svg" width="380" alt="Frameworks &amp; technologies: Spring · Apache Kafka · Flutter · Flask · Gradle" />
+  <img src="./profile/tools/card-04.svg" width="380" alt="Daily tools: Neovim · Git · Bash" />
+  <a href="https://github.com/badlogic/pi-mono"><img src="./profile/tools/card-05.svg" width="380" alt="Pi coding agent: Open Pi coding agent; opens link" /></a>
+  <img src="./profile/tools/card-06.svg" width="380" alt="Cloud &amp; hosting: Google Cloud · DigitalOcean · Self-hosted servers" />
+</div>
 
 ## 📊 Current Projects
 
@@ -32,6 +42,11 @@
 
 ## 📫 Get in Touch
 
-<img src="./profile/contact-card.svg" width="820" alt="Find me on LinkedIn or Instagram, or drop me an email: me@vgerasimov.dev · gerasimovvs@yahoo.com My blog is still there too—though the last post is rather old. The projects and opinions shared here are my own and do not reflect the views of my employer." />
-
-[![Open LinkedIn](./profile/links/contact-00.svg)](https://www.linkedin.com/in/wlad031/) [![Open Instagram](./profile/links/contact-01.svg)](https://www.instagram.com/wlad031/) [![Open me@vgerasimov\.dev](./profile/links/contact-02.svg)](mailto:me@vgerasimov.dev) [![Open gerasimovvs@yahoo\.com](./profile/links/contact-03.svg)](mailto:gerasimovvs@yahoo.com) [![Open blog](./profile/links/contact-04.svg)](https://blog.vgerasimov.dev)
+<div align="center">
+  <a href="https://www.linkedin.com/in/wlad031/"><img src="./profile/contact/card-00.svg" width="380" alt="LinkedIn: www.linkedin.com/in/wlad031/; opens link" /></a>
+  <a href="https://www.instagram.com/wlad031/"><img src="./profile/contact/card-01.svg" width="380" alt="Instagram: www.instagram.com/wlad031/; opens link" /></a>
+  <a href="mailto:me@vgerasimov.dev"><img src="./profile/contact/card-02.svg" width="380" alt="me@vgerasimov.dev: Send an email to me@vgerasimov.dev; opens link" /></a>
+  <a href="mailto:gerasimovvs@yahoo.com"><img src="./profile/contact/card-03.svg" width="380" alt="gerasimovvs@yahoo.com: Send an email to gerasimovvs@yahoo.com; opens link" /></a>
+  <a href="https://blog.vgerasimov.dev"><img src="./profile/contact/card-04.svg" width="380" alt="Blog: My blog is still there too—though the last post is rather old.; opens link" /></a>
+  <img src="./profile/contact/card-05.svg" width="380" alt="Disclaimer: The projects and opinions shared here are my own and do not reflect the views of my employer." />
+</div>
