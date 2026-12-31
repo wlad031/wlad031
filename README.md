@@ -35,34 +35,34 @@ Welcome to my GitHub profile! I'm a **Java Developer** with over 9 years of expe
 ## 🔧 Technologies & Tools
 
 **Languages**<br>
-![Java](https://img.shields.io/badge/Java-504945?style=for-the-badge&logo=openjdk&logoColor=EBDBB2)
-![Scala](https://img.shields.io/badge/Scala-504945?style=for-the-badge&logo=scala&logoColor=EBDBB2)
-![Python](https://img.shields.io/badge/Python-504945?style=for-the-badge&logo=python&logoColor=EBDBB2)
-![Go](https://img.shields.io/badge/Go-504945?style=for-the-badge&logo=go&logoColor=EBDBB2)
+![Java](assets/badges/java.svg)
+![Scala](assets/badges/scala.svg)
+![Python](assets/badges/python.svg)
+![Go](assets/badges/go.svg)
 
 **Infrastructure**<br>
-![Docker](https://img.shields.io/badge/Docker-504945?style=for-the-badge&logo=docker&logoColor=EBDBB2)
-![Ansible](https://img.shields.io/badge/Ansible-504945?style=for-the-badge&logo=ansible&logoColor=EBDBB2)
+![Docker](assets/badges/docker.svg)
+![Ansible](assets/badges/ansible.svg)
 
 **Databases**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-504945?style=for-the-badge&logo=postgresql&logoColor=EBDBB2)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-504945?style=for-the-badge&logo=influxdb&logoColor=EBDBB2)
-![SQLite](https://img.shields.io/badge/SQLite-504945?style=for-the-badge&logo=sqlite&logoColor=EBDBB2)
-![MySQL](https://img.shields.io/badge/MySQL-504945?style=for-the-badge&logo=mysql&logoColor=EBDBB2)
-![MongoDB](https://img.shields.io/badge/MongoDB-504945?style=for-the-badge&logo=mongodb&logoColor=EBDBB2)
+![PostgreSQL](assets/badges/postgresql.svg)
+![InfluxDB](assets/badges/influxdb.svg)
+![SQLite](assets/badges/sqlite.svg)
+![MySQL](assets/badges/mysql.svg)
+![MongoDB](assets/badges/mongodb.svg)
 
 **Frameworks & technologies**<br>
-![Spring](https://img.shields.io/badge/Spring-504945?style=for-the-badge&logo=spring&logoColor=EBDBB2)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-504945?style=for-the-badge&logo=apachekafka&logoColor=EBDBB2)
-![Flutter](https://img.shields.io/badge/Flutter-504945?style=for-the-badge&logo=flutter&logoColor=EBDBB2)
-![Flask](https://img.shields.io/badge/Flask-504945?style=for-the-badge&logo=flask&logoColor=EBDBB2)
-![Gradle](https://img.shields.io/badge/Gradle-504945?style=for-the-badge&logo=gradle&logoColor=EBDBB2)
+![Spring](assets/badges/spring.svg)
+![Apache Kafka](assets/badges/apache-kafka.svg)
+![Flutter](assets/badges/flutter.svg)
+![Flask](assets/badges/flask.svg)
+![Gradle](assets/badges/gradle.svg)
 
 **Daily tools**<br>
-![Neovim](https://img.shields.io/badge/Neovim-504945?style=for-the-badge&logo=neovim&logoColor=EBDBB2)
-![Git](https://img.shields.io/badge/Git-504945?style=for-the-badge&logo=git&logoColor=EBDBB2)
-![Bash](https://img.shields.io/badge/Bash-504945?style=for-the-badge&logo=gnubash&logoColor=EBDBB2)
-[![Pi coding agent](https://img.shields.io/badge/Pi%20coding%20agent-504945?style=for-the-badge)](https://github.com/badlogic/pi-mono)
+![Neovim](assets/badges/neovim.svg)
+![Git](assets/badges/git.svg)
+![Bash](assets/badges/bash.svg)
+[![Pi coding agent](assets/badges/pi-coding-agent.svg)](https://github.com/badlogic/pi-mono)
 
 **Cloud & hosting**<br>
 Google Cloud · DigitalOcean · Self-hosted servers
