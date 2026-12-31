@@ -33,5 +33,11 @@
 ## 📫 Get in Touch
 
 <div align="left">
-<a href="https://www.linkedin.com/in/wlad031/"><img src="./profile/contact/card-00.svg" width="400" alt="LinkedIn: www.linkedin.com/in/wlad031/; opens link" /></a>&#8203;<a href="https://www.instagram.com/wlad031/"><img src="./profile/contact/card-01.svg" width="400" alt="Instagram: www.instagram.com/wlad031/; opens link" /></a>&#8203;<a href="mailto:me@vgerasimov.dev"><img src="./profile/contact/card-02.svg" width="400" alt="me@vgerasimov.dev: Send an email to me@vgerasimov.dev; opens link" /></a>&#8203;<a href="mailto:gerasimovvs@yahoo.com"><img src="./profile/contact/card-03.svg" width="400" alt="gerasimovvs@yahoo.com: Send an email to gerasimovvs@yahoo.com; opens link" /></a>&#8203;<a href="https://blog.vgerasimov.dev"><img src="./profile/contact/card-04.svg" width="400" alt="Blog: My blog is still there too—though the last post is rather old.; opens link" /></a>&#8203;<img src="./profile/contact/card-05.svg" width="400" alt="Disclaimer: The projects and opinions shared here are my own and do not reflect the views of my employer." />
+<a href="https://www.linkedin.com/in/wlad031/"><img src="./profile/contact/card-00.svg" width="400" alt="LinkedIn: www.linkedin.com/in/wlad031/; opens link" /></a>&#8203;<a href="https://www.instagram.com/wlad031/"><img src="./profile/contact/card-01.svg" width="400" alt="Instagram: www.instagram.com/wlad031/; opens link" /></a>&#8203;<a href="mailto:me@vgerasimov.dev"><img src="./profile/contact/card-02.svg" width="400" alt="me@vgerasimov.dev: Send an email to me@vgerasimov.dev; opens link" /></a>&#8203;<a href="mailto:gerasimovvs@yahoo.com"><img src="./profile/contact/card-03.svg" width="400" alt="gerasimovvs@yahoo.com: Send an email to gerasimovvs@yahoo.com; opens link" /></a>&#8203;<a href="https://blog.vgerasimov.dev"><img src="./profile/contact/card-04.svg" width="400" alt="Blog: My blog is still there too—though the last post is rather old.; opens link" /></a>
+</div>
+
+## 📜 Disclaimer
+
+<div align="left">
+<img src="./profile/disclaimer/card-00.svg" width="400" alt="Disclaimer: The projects and opinions shared here are my own and do not reflect the views of my employer." />
 </div>
