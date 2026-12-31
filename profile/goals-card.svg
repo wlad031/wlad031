@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="198" viewBox="0 0 820 198" role="img" aria-labelledby="title desc">
+<title id="title">WHAT’S NEXT</title><desc id="desc">Bring more of LifeDB to life.; Keep exploring AI in software development.; Contribute to open-source homelab automation and self-hosted tools.</desc>
+<rect width="820" height="198" rx="8" fill="#282828"/>
+<text x="34" y="48" fill="#ebdbb2" font-size="18" font-family="Verdana, sans-serif" font-weight="bold">WHAT’S NEXT</text>
+<path d="M34 70H786" stroke="#504945"/>
+<text x="34" y="95" fill="#b8bb26" font-size="16" font-family="Verdana, sans-serif" font-weight="bold">›</text>
+<text x="56" y="95" fill="#d5c4a1" font-size="12" font-family="Verdana, sans-serif">Bring more of LifeDB to life.</text>
+<text x="34" y="124" fill="#b8bb26" font-size="16" font-family="Verdana, sans-serif" font-weight="bold">›</text>
+<text x="56" y="124" fill="#d5c4a1" font-size="12" font-family="Verdana, sans-serif">Keep exploring AI in software development.</text>
+<text x="34" y="153" fill="#b8bb26" font-size="16" font-family="Verdana, sans-serif" font-weight="bold">›</text>
+<text x="56" y="153" fill="#d5c4a1" font-size="12" font-family="Verdana, sans-serif">Contribute to open-source homelab automation and self-hosted tools.</text>
+</svg>

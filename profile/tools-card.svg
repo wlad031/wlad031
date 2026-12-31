@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="471" viewBox="0 0 820 471" role="img" aria-labelledby="title desc">
+<title id="title">THE WORKBENCH</title><desc id="desc">Languages: Java, Scala, Python, Go; Infrastructure: Docker, Ansible; Databases: PostgreSQL, InfluxDB, SQLite, MySQL, MongoDB; Frameworks &amp; technologies: Spring, Apache Kafka, Flutter, Flask, Gradle; Daily tools: Neovim, Git, Bash, Pi coding agent; Cloud &amp; hosting: Google Cloud, DigitalOcean, Self-hosted servers</desc>
+<rect width="820" height="471" rx="8" fill="#282828"/>
+<text x="34" y="48" fill="#ebdbb2" font-size="18" font-family="Verdana, sans-serif" font-weight="bold">THE WORKBENCH</text>
+<path d="M34 70H786" stroke="#504945"/>
+<text x="34" y="95" fill="#b8bb26" font-size="10" font-family="Verdana, sans-serif" font-weight="bold">LANGUAGES</text>
+<rect x="34" y="108" width="50.4" height="23" rx="3" fill="#3c3836"/>
+<text x="45" y="123" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Java</text>
+<rect x="91.4" y="108" width="57.5" height="23" rx="3" fill="#3c3836"/>
+<text x="102.4" y="123" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Scala</text>
+<rect x="155.9" y="108" width="64.6" height="23" rx="3" fill="#3c3836"/>
+<text x="166.9" y="123" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Python</text>
+<rect x="227.5" y="108" width="45.0" height="23" rx="3" fill="#3c3836"/>
+<text x="238.5" y="123" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Go</text>
+<text x="34" y="155" fill="#b8bb26" font-size="10" font-family="Verdana, sans-serif" font-weight="bold">INFRASTRUCTURE</text>
+<rect x="34" y="168" width="64.6" height="23" rx="3" fill="#3c3836"/>
+<text x="45" y="183" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Docker</text>
+<rect x="105.6" y="168" width="71.7" height="23" rx="3" fill="#3c3836"/>
+<text x="116.6" y="183" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Ansible</text>
+<text x="34" y="215" fill="#b8bb26" font-size="10" font-family="Verdana, sans-serif" font-weight="bold">DATABASES</text>
+<rect x="34" y="228" width="93.0" height="23" rx="3" fill="#3c3836"/>
+<text x="45" y="243" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">PostgreSQL</text>
+<rect x="134.0" y="228" width="78.8" height="23" rx="3" fill="#3c3836"/>
+<text x="145.0" y="243" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">InfluxDB</text>
+<rect x="219.8" y="228" width="64.6" height="23" rx="3" fill="#3c3836"/>
+<text x="230.8" y="243" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">SQLite</text>
+<rect x="291.4" y="228" width="57.5" height="23" rx="3" fill="#3c3836"/>
+<text x="302.4" y="243" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">MySQL</text>
+<rect x="355.9" y="228" width="71.7" height="23" rx="3" fill="#3c3836"/>
+<text x="366.9" y="243" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">MongoDB</text>
+<text x="34" y="275" fill="#b8bb26" font-size="10" font-family="Verdana, sans-serif" font-weight="bold">FRAMEWORKS &amp; TECHNOLOGIES</text>
+<rect x="34" y="288" width="64.6" height="23" rx="3" fill="#3c3836"/>
+<text x="45" y="303" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Spring</text>
+<rect x="105.6" y="288" width="107.2" height="23" rx="3" fill="#3c3836"/>
+<text x="116.6" y="303" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Apache Kafka</text>
+<rect x="219.79999999999998" y="288" width="71.7" height="23" rx="3" fill="#3c3836"/>
+<text x="230.79999999999998" y="303" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Flutter</text>
+<rect x="298.5" y="288" width="57.5" height="23" rx="3" fill="#3c3836"/>
+<text x="309.5" y="303" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Flask</text>
+<rect x="363.0" y="288" width="64.6" height="23" rx="3" fill="#3c3836"/>
+<text x="374.0" y="303" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Gradle</text>
+<text x="34" y="335" fill="#b8bb26" font-size="10" font-family="Verdana, sans-serif" font-weight="bold">DAILY TOOLS</text>
+<rect x="34" y="348" width="64.6" height="23" rx="3" fill="#3c3836"/>
+<text x="45" y="363" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Neovim</text>
+<rect x="105.6" y="348" width="45.0" height="23" rx="3" fill="#3c3836"/>
+<text x="116.6" y="363" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Git</text>
+<rect x="157.6" y="348" width="50.4" height="23" rx="3" fill="#3c3836"/>
+<text x="168.6" y="363" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Bash</text>
+<rect x="215.0" y="348" width="128.5" height="23" rx="3" fill="#3c3836"/>
+<text x="226.0" y="363" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Pi coding agent</text>
+<text x="34" y="395" fill="#b8bb26" font-size="10" font-family="Verdana, sans-serif" font-weight="bold">CLOUD &amp; HOSTING</text>
+<rect x="34" y="408" width="107.2" height="23" rx="3" fill="#3c3836"/>
+<text x="45" y="423" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Google Cloud</text>
+<rect x="148.2" y="408" width="107.2" height="23" rx="3" fill="#3c3836"/>
+<text x="159.2" y="423" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">DigitalOcean</text>
+<rect x="262.4" y="408" width="156.9" height="23" rx="3" fill="#3c3836"/>
+<text x="273.4" y="423" fill="#ebdbb2" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace">Self-hosted servers</text>
+</svg>

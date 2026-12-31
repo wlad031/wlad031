@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="361" viewBox="0 0 820 361" role="img" aria-labelledby="title desc">
+<title id="title">CURRENT PROJECTS</title><desc id="desc">shoutrrr-web: A web interface for Shoutrrr; LifeDB: a project for securely tracking anything. There are a lot more ideas where that came from.; Lizp: my own Lisp dialect, written in Scala.; templo: Simple template engine written in Scala; md4s: Markdown for Scala</desc>
+<rect width="820" height="361" rx="8" fill="#282828"/>
+<text x="34" y="48" fill="#ebdbb2" font-size="18" font-family="Verdana, sans-serif" font-weight="bold">CURRENT PROJECTS</text>
+<path d="M34 70H786" stroke="#504945"/>
+<text x="34" y="95" fill="#83a598" font-size="14" font-family="Verdana, sans-serif" font-weight="bold">shoutrrr-web</text>
+<text x="690" y="95" fill="#a89984" font-size="10" font-family="Verdana, sans-serif">PINNED</text>
+<text x="34" y="116" fill="#d5c4a1" font-size="12" font-family="Verdana, sans-serif">A web interface for Shoutrrr</text>
+<text x="34" y="145" fill="#83a598" font-size="14" font-family="Verdana, sans-serif" font-weight="bold">LifeDB</text>
+<text x="690" y="145" fill="#a89984" font-size="10" font-family="Verdana, sans-serif">PINNED</text>
+<text x="34" y="166" fill="#d5c4a1" font-size="12" font-family="Verdana, sans-serif">a project for securely tracking anything. There are a lot more ideas where that came from.</text>
+<text x="34" y="195" fill="#83a598" font-size="14" font-family="Verdana, sans-serif" font-weight="bold">Lizp</text>
+<text x="690" y="195" fill="#a89984" font-size="10" font-family="Verdana, sans-serif">PINNED</text>
+<text x="34" y="216" fill="#d5c4a1" font-size="12" font-family="Verdana, sans-serif">my own Lisp dialect, written in Scala.</text>
+<text x="34" y="245" fill="#83a598" font-size="14" font-family="Verdana, sans-serif" font-weight="bold">templo</text>
+<text x="690" y="245" fill="#a89984" font-size="10" font-family="Verdana, sans-serif">RECENT</text>
+<text x="34" y="266" fill="#d5c4a1" font-size="12" font-family="Verdana, sans-serif">Simple template engine written in Scala</text>
+<text x="34" y="295" fill="#83a598" font-size="14" font-family="Verdana, sans-serif" font-weight="bold">md4s</text>
+<text x="690" y="295" fill="#a89984" font-size="10" font-family="Verdana, sans-serif">RECENT</text>
+<text x="34" y="316" fill="#d5c4a1" font-size="12" font-family="Verdana, sans-serif">Markdown for Scala</text>
+</svg>
