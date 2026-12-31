@@ -18,21 +18,8 @@ Welcome to my GitHub profile! I'm a **Java Developer** with over 9 years of expe
 ---
 
 <div align="center">
-  <img src="./profile/stats.svg" height="135" alt="GitHub statistics" />
-  <img src="./profile/top-langs.svg" height="135" alt="Most used languages" />
+  <img src="./profile/combined-metrics.svg" width="820" alt="Combined GitHub and Gitea statistics, activity calendar and primary languages" />
 </div>
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=wlad031&amp;locale=en&amp;mode=daily&amp;theme=gruvbox&amp;hide_border=true&amp;border_radius=5&amp;order=3" height="135" alt="GitHub contribution streak" />
-</div>
-
-<div align="center">
-  <img src="./profile/combined-metrics.svg" width="720" alt="GitHub and Gitea owned repositories and activity over the last 365 days" />
-</div>
-
-<details>
-  <summary>More GitHub metrics</summary>
-  <img src="./profile/github-metrics.svg" alt="Detailed GitHub metrics" />
-</details>
 
 ---
 
